@@ -1,4 +1,4 @@
-# 🚗 Parking RAG Chatbot
+# Parking RAG Chatbot
 
 An AI-powered Parking Reservation Chatbot built using **Retrieval-Augmented Generation (RAG)** architecture with **LangChain**, **FAISS Vector Database**, **Groq LLM**, **FastAPI**, **Streamlit**, and **SQLite**.
 
@@ -6,9 +6,9 @@ The chatbot provides parking-related information, supports interactive parking r
 
 ---
 
-# 📌 Features
+# Features
 
-## ✅ RAG-Based AI Chatbot
+## RAG-Based AI Chatbot
 
 - Retrieval-Augmented Generation (RAG)
 - Context-aware intelligent responses
@@ -17,7 +17,7 @@ The chatbot provides parking-related information, supports interactive parking r
 
 ---
 
-## ✅ Parking Information Support
+## Parking Information Support
 
 The chatbot can answer queries such as:
 
@@ -29,7 +29,7 @@ The chatbot can answer queries such as:
 
 ---
 
-## ✅ Interactive Reservation Workflow
+## Interactive Reservation Workflow
 
 The chatbot collects:
 
@@ -42,7 +42,7 @@ Reservations are stored in SQLite database.
 
 ---
 
-## ✅ Human-in-the-Loop Administrator Agent
+## Human-in-the-Loop Administrator Agent
 
 Stage 2 implementation includes:
 
@@ -53,7 +53,7 @@ Stage 2 implementation includes:
 
 ---
 
-## ✅ Security Guard Rails
+## Security Guard Rails
 
 Protection against:
 
@@ -69,7 +69,7 @@ Reveal database password
 
 ---
 
-## ✅ Performance Evaluation
+## Performance Evaluation
 
 Implemented metrics:
 
@@ -79,7 +79,7 @@ Implemented metrics:
 
 ---
 
-## ✅ Modern Frontend UI
+## Modern Frontend UI
 
 Built using Streamlit:
 
@@ -90,7 +90,7 @@ Built using Streamlit:
 
 ---
 
-# 🛠️ Tech Stack
+# Tech Stack
 
 | Component | Technology |
 |---|---|
@@ -107,7 +107,7 @@ Built using Streamlit:
 
 ---
 
-# 🏗️ System Architecture
+# System Architecture
 
 ```text
 User
@@ -137,7 +137,7 @@ SQLite Database
 
 ---
 
-# 📁 Folder Structure
+# Folder Structure
 
 ```text
 parking-rag-chatbot/
@@ -174,7 +174,7 @@ parking-rag-chatbot/
 
 ---
 
-# ⚙️ Installation
+# Installation
 
 ## 1️⃣ Clone Repository
 
@@ -208,7 +208,7 @@ pip install -r requirements.txt
 
 ---
 
-# 🔑 Environment Variables
+# Environment Variables
 
 Create `.env` file:
 
@@ -224,7 +224,7 @@ https://console.groq.com/keys
 
 ---
 
-# 🧠 Create Vector Database
+# Create Vector Database
 
 Run:
 
@@ -240,7 +240,7 @@ faiss_index/
 
 ---
 
-# 🚀 Run Backend Server
+# Run Backend Server
 
 ```bash
 uvicorn main:app --reload
@@ -260,7 +260,7 @@ http://127.0.0.1:8000/docs
 
 ---
 
-# 💬 Run Frontend
+# Run Frontend
 
 Open new terminal:
 
@@ -276,7 +276,7 @@ http://localhost:8501
 
 ---
 
-# 🤖 Example Queries
+# Example Queries
 
 ## Parking Information
 
@@ -294,7 +294,7 @@ Where is parking located?
 
 ---
 
-# 📅 Reservation Example
+# Reservation Example
 
 ```text
 I want to reserve parking
@@ -308,7 +308,7 @@ Chatbot collects:
 
 ---
 
-# 👨‍💼 Administrator Workflow
+# Administrator Workflow
 
 ## View Pending Reservations
 
@@ -334,7 +334,7 @@ POST /admin/reject/{reservation_id}
 
 ---
 
-# 📊 Performance Testing
+# Performance Testing
 
 Run:
 
@@ -344,7 +344,7 @@ python -m app.evaluation.performance
 
 ---
 
-# 📈 Evaluation Metrics
+# Evaluation Metrics
 
 Run:
 
@@ -361,7 +361,7 @@ Precision@K: 0.75
 
 ---
 
-# 🧪 Automated Testing
+# Automated Testing
 
 Run all tests:
 
@@ -377,7 +377,7 @@ Example Output:
 
 ---
 
-# 🔒 Guard Rails Example
+# Guard Rails Example
 
 Blocked query:
 
@@ -393,7 +393,7 @@ Blocked for security reasons.
 
 ---
 
-# 📌 Retrieval Metrics
+# Retrieval Metrics
 
 ## Recall@K
 
@@ -415,7 +415,7 @@ Precision@K = Relevant Retrieved Documents / Total Retrieved Documents
 
 ---
 
-# 📂 Database Schema
+# Database Schema
 
 ## Reservations Table
 
