@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Streamlit Cache
+.streamlit/
+
+# Pytest Cache
+.pytest_cache/
+
+# Python Distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# SQLite Database
+*.db
+*.sqlite3
+
+# FAISS Vector Database
+faiss_index/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Coverage Reports
+htmlcov/
+.coverage
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Docker
+docker-compose.override.yml
+
+# HuggingFace Cache
+.cache/
+huggingface/
+
+# LangChain Cache
+.langchain/
+
+# Uploaded Files
+uploads/
+
+# Test Artifacts
+test_results/
+
+# Streamlit Secrets
+.streamlit/secrets.toml
