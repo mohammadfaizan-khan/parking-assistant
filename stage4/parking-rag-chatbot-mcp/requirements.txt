@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-groq
+faiss-cpu
+python-dotenv
+fastapi
+uvicorn
+pydantic
+pytest
+sentence-transformers
+langchain-text-splitters
+langgraph>=0.2.0
+langgraph-checkpoint-sqlite
