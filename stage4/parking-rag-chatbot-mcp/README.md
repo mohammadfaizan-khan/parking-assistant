@@ -1,4 +1,5 @@
 # Smart Parking HITL Chatbot
+# Smart Parking HITL Chatbot
 
 An AI-powered Parking Reservation Chatbot built using **Retrieval-Augmented Generation (RAG)** architecture with **LangChain**, **FastAPI**, **Streamlit**, **FAISS**, **Groq LLM**, and **SQLite**.
 
@@ -15,7 +16,9 @@ The system supports:
 ---
 
 # Project Stages
+# Project Stages
 
+## Stage 1 — RAG Chatbot System
 ## Stage 1 — RAG Chatbot System
 
 Implemented:
@@ -29,6 +32,7 @@ Implemented:
 ---
 
 ## Stage 2 — Human-in-the-Loop Agent
+## Stage 2 — Human-in-the-Loop Agent
 
 Implemented:
 - Administrator agent
@@ -40,6 +44,7 @@ Implemented:
 ---
 
 ## Stage 3 — MCP/File Processing Server
+## Stage 3 — MCP/File Processing Server
 
 Implemented:
 - FastAPI-based MCP/file-processing workflow
@@ -50,7 +55,9 @@ Implemented:
 ---
 
 # Features
+# Features
 
+## AI Chatbot
 ## AI Chatbot
 
 The chatbot can answer:
@@ -63,6 +70,7 @@ The chatbot can answer:
 
 ---
 
+## Interactive Reservation Workflow
 ## Interactive Reservation Workflow
 
 The chatbot collects:
@@ -77,6 +85,7 @@ Reservations are stored in SQLite database.
 ---
 
 ## Human-in-the-Loop Approval System
+## Human-in-the-Loop Approval System
 
 Workflow:
 
@@ -88,6 +97,7 @@ Workflow:
 
 ---
 
+## MCP/File Processing Workflow
 ## MCP/File Processing Workflow
 
 After approval:
@@ -104,8 +114,15 @@ Format:
 Name | Car Number | Reservation Period | Approval Time
 ```
 
+Example:
+
+```text
+MFK | VEHICLE001 | 01st June 2026 9:00 AM | 2026-06-01 13:15:20
+```
+
 ---
 
+## Security Features
 ## Security Features
 
 Implemented protections:
@@ -118,6 +135,7 @@ Implemented protections:
 ---
 
 ## Evaluation Metrics
+## Evaluation Metrics
 
 Implemented:
 
@@ -127,6 +145,7 @@ Implemented:
 
 ---
 
+## Automated Testing
 ## Automated Testing
 
 Implemented using:
@@ -144,6 +163,7 @@ Includes:
 ---
 
 # Tech Stack
+# Tech Stack
 
 | Component | Technology |
 |---|---|
@@ -160,6 +180,7 @@ Includes:
 
 ---
 
+# System Architecture
 # System Architecture
 
 ```text
@@ -192,6 +213,7 @@ approved_reservations.txt
 
 ---
 
+# Folder Structure
 # Folder Structure
 
 ```text
@@ -233,7 +255,7 @@ smart-parking-hitl-chatbot/
 
 ---
 
-# Installation
+#  Installation
 
 ## 1️⃣ Clone Repository
 
@@ -284,6 +306,7 @@ https://console.groq.com/keys
 ---
 
 # Create Vector Database
+# Create Vector Database
 
 Run:
 
@@ -299,6 +322,7 @@ faiss_index/
 
 ---
 
+# Run Backend Server
 # Run Backend Server
 
 ```bash
@@ -320,6 +344,7 @@ http://127.0.0.1:8000/docs
 ---
 
 # Run Frontend
+# Run Frontend
 
 Open new terminal:
 
@@ -335,6 +360,7 @@ http://localhost:8501
 
 ---
 
+# Example Queries
 # Example Queries
 
 ## Parking Information
@@ -354,6 +380,7 @@ Where is parking located?
 ---
 
 # Reservation Example
+# Reservation Example
 
 ```text
 I want to reserve parking
@@ -367,6 +394,7 @@ The chatbot collects:
 
 ---
 
+# Administrator APIs
 # Administrator APIs
 
 ## View Pending Reservations
@@ -394,6 +422,7 @@ POST /admin/reject/{reservation_id}
 ---
 
 # Admin Security
+# Admin Security
 
 Admin APIs require secret key:
 
@@ -411,6 +440,7 @@ Unauthorized users receive:
 
 ---
 
+# Performance Testing
 # Performance Testing
 
 Run:
@@ -432,6 +462,7 @@ Latency: 7.19 seconds
 ---
 
 # Evaluation Metrics
+# Evaluation Metrics
 
 Run:
 
@@ -449,6 +480,7 @@ Precision@K: 0.75
 ---
 
 # Automated Testing
+# Automated Testing
 
 Run all tests:
 
@@ -464,6 +496,7 @@ Example Output:
 
 ---
 
+# Database Schema
 # Database Schema
 
 ## Reservations Table
