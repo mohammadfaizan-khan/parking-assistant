@@ -1,0 +1,16 @@
+Parking Location:
+The parking facility is located near Gate 2.
+
+Working Hours:
+Open daily from 8 AM to 10 PM.
+
+Parking Charges:
+Cars: Rs50/hour
+Bikes: Rs20/hour
+
+Reservation Process:
+Users must provide name, vehicle number, date, and time.
+
+Parking Rules:
+No overnight parking allowed.
+Follow parking lane instructions.
